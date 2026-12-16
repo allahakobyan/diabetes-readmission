@@ -1,0 +1,317 @@
+{
+  "model": "Random Forest",
+  "threshold": 0.5,
+  "features": [
+    "race",
+    "gender",
+    "age",
+    "time_in_hospital",
+    "payer_code",
+    "medical_specialty",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "max_glu_serum",
+    "A1Cresult",
+    "insulin",
+    "change",
+    "diabetesMed",
+    "admission_type",
+    "discharge_disposition",
+    "admission_source",
+    "diag_1_group",
+    "diag_2_group",
+    "diag_3_group",
+    "diabetes_any_diag",
+    "on_biguanides",
+    "on_meglitinides",
+    "on_sulfonylureas",
+    "on_thiazolidinediones",
+    "on_alpha_glucosidase_inhibitors",
+    "n_diabetes_meds",
+    "n_dose_up",
+    "n_dose_down",
+    "total_prior_visits"
+  ],
+  "categories": {
+    "race": [
+      "AfricanAmerican",
+      "Asian",
+      "Caucasian",
+      "Hispanic",
+      "Other",
+      "Unknown"
+    ],
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "payer_code": [
+      "BC",
+      "CM",
+      "CP",
+      "HM",
+      "MC",
+      "MD",
+      "OG",
+      "Other",
+      "SP",
+      "UN",
+      "Unknown"
+    ],
+    "medical_specialty": [
+      "Cardiology",
+      "Emergency/Trauma",
+      "Family/GeneralPractice",
+      "InternalMedicine",
+      "Nephrology",
+      "Orthopedics",
+      "Orthopedics-Reconstructive",
+      "Other",
+      "Pulmonology",
+      "Radiologist",
+      "Surgery-General",
+      "Unknown"
+    ],
+    "max_glu_serum": [
+      ">200",
+      ">300",
+      "Norm",
+      "Not measured"
+    ],
+    "A1Cresult": [
+      ">7",
+      ">8",
+      "Norm",
+      "Not measured"
+    ],
+    "insulin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "admission_type": [
+      "Elective",
+      "Emergency",
+      "Other",
+      "Unknown",
+      "Urgent"
+    ],
+    "discharge_disposition": [
+      "Home",
+      "Home with care",
+      "Left against advice",
+      "Transferred to facility",
+      "Unknown"
+    ],
+    "admission_source": [
+      "Emergency room",
+      "Other",
+      "Referral",
+      "Transfer",
+      "Unknown"
+    ],
+    "diag_1_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Missing",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ],
+    "diag_2_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Missing",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ],
+    "diag_3_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Missing",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ]
+  },
+  "numeric_ranges": {
+    "age": [
+      5,
+      95,
+      65.0
+    ],
+    "time_in_hospital": [
+      1,
+      14,
+      4.0
+    ],
+    "num_lab_procedures": [
+      1,
+      132,
+      44.0
+    ],
+    "num_procedures": [
+      0,
+      6,
+      1.0
+    ],
+    "num_medications": [
+      1,
+      81,
+      15.0
+    ],
+    "number_outpatient": [
+      0,
+      42,
+      0.0
+    ],
+    "number_emergency": [
+      0,
+      76,
+      0.0
+    ],
+    "number_inpatient": [
+      0,
+      21,
+      0.0
+    ],
+    "number_diagnoses": [
+      1,
+      16,
+      8.0
+    ],
+    "change": [
+      0,
+      1,
+      0.0
+    ],
+    "diabetesMed": [
+      0,
+      1,
+      1.0
+    ],
+    "diabetes_any_diag": [
+      0,
+      1,
+      0.0
+    ],
+    "on_biguanides": [
+      0,
+      1,
+      0.0
+    ],
+    "on_meglitinides": [
+      0,
+      1,
+      0.0
+    ],
+    "on_sulfonylureas": [
+      0,
+      1,
+      0.0
+    ],
+    "on_thiazolidinediones": [
+      0,
+      1,
+      0.0
+    ],
+    "on_alpha_glucosidase_inhibitors": [
+      0,
+      1,
+      0.0
+    ],
+    "n_diabetes_meds": [
+      0,
+      6,
+      1.0
+    ],
+    "n_dose_up": [
+      0,
+      3,
+      0.0
+    ],
+    "n_dose_down": [
+      0,
+      3,
+      0.0
+    ],
+    "total_prior_visits": [
+      0,
+      80,
+      0.0
+    ]
+  },
+  "test_metrics": {
+    "test_roc_auc": 0.674251591518914,
+    "accuracy": 0.6605652217640551,
+    "precision": 0.186533595726736,
+    "recall": 0.5794759825327511,
+    "f1": 0.2822203317737133
+  },
+  "base_rate": 0.11515639143115759,
+  "decile_lift": {
+    "D1": 0.2895927601809955,
+    "D2": 0.16691804927099044,
+    "D3": 0.1317907444668008,
+    "D4": 0.13423831070889894,
+    "D5": 0.0960764587525151,
+    "D6": 0.08949220713926596,
+    "D7": 0.07394366197183098,
+    "D8": 0.07088989441930618,
+    "D9": 0.056841046277665994,
+    "D10": 0.04172951231774761
+  },
+  "comparison": [
+    {
+      "model": "Random Forest",
+      "Test ROC-AUC": 0.6743,
+      "Accuracy": 0.6606,
+      "Precision": 0.1865,
+      "Recall": 0.5795,
+      "F1": 0.2822
+    },
+    {
+      "model": "Logistic Regression",
+      "Test ROC-AUC": 0.6617,
+      "Accuracy": 0.6533,
+      "Precision": 0.1779,
+      "Recall": 0.5555,
+      "F1": 0.2695
+    },
+    {
+      "model": "Decision Tree",
+      "Test ROC-AUC": 0.6542,
+      "Accuracy": 0.5869,
+      "Precision": 0.1673,
+      "Recall": 0.6502,
+      "F1": 0.2661
+    },
+    {
+      "model": "KNN",
+      "Test ROC-AUC": 0.629,
+      "Accuracy": 0.6329,
+      "Precision": 0.1648,
+      "Recall": 0.538,
+      "F1": 0.2523
+    }
+  ]
+}
