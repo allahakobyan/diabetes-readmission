@@ -1,4 +1,5 @@
 # Predicting 30-Day Hospital Readmission of Diabetic Patients
+# [▶ OPEN THE WEBSITE](https://diabetes-readmission-5b4zytp76uhdknqimhecvb.streamlit.app)
 
 Final Machine Learning Project — French University in Armenia (UFAR) · Université de Toulouse
 
