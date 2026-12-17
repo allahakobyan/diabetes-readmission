@@ -1,0 +1,24 @@
+med_column,is_combination,drug_classes
+metformin,False,Biguanides
+repaglinide,False,Meglitinides
+nateglinide,False,Meglitinides
+chlorpropamide,False,Sulfonylureas
+glimepiride,False,Sulfonylureas
+acetohexamide,False,Sulfonylureas
+glipizide,False,Sulfonylureas
+glyburide,False,Sulfonylureas
+tolbutamide,False,Sulfonylureas
+pioglitazone,False,Thiazolidinediones
+rosiglitazone,False,Thiazolidinediones
+acarbose,False,Alpha-glucosidase inhibitors
+miglitol,False,Alpha-glucosidase inhibitors
+troglitazone,False,Thiazolidinediones
+tolazamide,False,Sulfonylureas
+examide,False,Not found
+citoglipton,False,Not found
+insulin,False,Insulins
+glyburide-metformin,True,Biguanides|Sulfonylureas
+glipizide-metformin,True,Biguanides|Sulfonylureas
+glimepiride-pioglitazone,True,Sulfonylureas|Thiazolidinediones
+metformin-rosiglitazone,True,Biguanides|Thiazolidinediones
+metformin-pioglitazone,True,Biguanides|Thiazolidinediones

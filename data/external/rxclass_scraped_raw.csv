@@ -1,0 +1,184 @@
+drug,found,section,class_name,class_source,relation,scraped_at
+acarbose,True,Member of [through ingredient],"Colitis, Ulcerative",DISEASE,ci_with,2026-11-25
+acarbose,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+acarbose,True,Member of [through ingredient],Digestive System Abnormalities,DISEASE,ci_with,2026-11-25
+acarbose,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+acarbose,True,Member of [through ingredient],Intestinal Obstruction,DISEASE,ci_with,2026-11-25
+acarbose,True,Member of [through ingredient],Liver Cirrhosis,DISEASE,ci_with,2026-11-25
+acarbose,True,Member of [through ingredient],Malabsorption Syndromes,DISEASE,ci_with,2026-11-25
+acarbose,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+acarbose,True,Member of [through ingredient],Alpha-glucosidase inhibitor-containing product,DISPOS,isa_disposition,2026-11-25
+acarbose,True,Member of [through ingredient],alpha-Glucosidase Inhibitor,EPC,has_epc,2026-11-25
+acarbose,True,Member of [through ingredient],alpha Glucosidase Inhibitors,MOA,has_moa,2026-11-25
+acarbose,True,Member of [through ingredient],Carbohydrate-containing product,STRUCT,isa_structure,2026-11-25
+acarbose,True,Member of [through single-ingredient products],Alpha glucosidase inhibitors,ATC1-4,,2026-11-25
+acarbose,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+acarbose,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+acetohexamide,True,Member of [through ingredient],Pregnancy,DISEASE,ci_with,2026-11-25
+acetohexamide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+acetohexamide,True,Member of [through ingredient],Sulfonylurea-containing product,STRUCT,isa_structure,2026-11-25
+acetohexamide,True,Member of [through single-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+chlorpropamide,True,Member of [through ingredient],"Diabetes Mellitus, Type 1",DISEASE,ci_with,2026-11-25
+chlorpropamide,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+chlorpropamide,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+chlorpropamide,True,Member of [through ingredient],Lactation,DISEASE,ci_with,2026-11-25
+chlorpropamide,True,Member of [through ingredient],Pregnancy,DISEASE,ci_with,2026-11-25
+chlorpropamide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+chlorpropamide,True,Member of [through ingredient],Sulfonylurea-containing product,STRUCT,isa_structure,2026-11-25
+chlorpropamide,True,Member of [through single-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+citoglipton,False,,,,,2026-11-25
+examide,False,,,,,2026-11-25
+glimepiride,True,Member of [through ingredient],Sulfonylurea Compounds,CHEM,has_chemical_structure,2026-11-25
+glimepiride,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+glimepiride,True,Member of [through ingredient],Hypersensitivity,DISEASE,ci_with,2026-11-25
+glimepiride,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+glimepiride,True,Member of [through ingredient],Sulfonylurea,EPC,has_epc,2026-11-25
+glimepiride,True,Member of [through ingredient],Sulfonylurea-containing product,STRUCT,isa_structure,2026-11-25
+glimepiride,True,Member of [through single-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+glimepiride,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+glimepiride,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+glimepiride,True,Member of [through multi-ingredient products],Combinations of oral blood glucose lowering drugs,ATC1-4,,2026-11-25
+glimepiride,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+glimepiride,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+glipizide,True,Member of [through ingredient],Sulfonylurea Compounds,CHEM,has_chemical_structure,2026-11-25
+glipizide,True,Member of [through ingredient],"Diabetes Mellitus, Type 1",DISEASE,ci_with,2026-11-25
+glipizide,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+glipizide,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+glipizide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+glipizide,True,Member of [through ingredient],Sulfonylurea,EPC,has_epc,2026-11-25
+glipizide,True,Member of [through ingredient],Hepatic Metabolism,PK,site_of_metabolism,2026-11-25
+glipizide,True,Member of [through ingredient],Sulfonylurea-containing product,STRUCT,isa_structure,2026-11-25
+glipizide,True,Member of [through single-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+glipizide,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+glipizide,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+glipizide,True,Member of [through multi-ingredient products],Combinations of oral blood glucose lowering drugs,ATC1-4,,2026-11-25
+glipizide,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+glyburide,True,Member of [through ingredient],Sulfonylurea Compounds,CHEM,has_chemical_structure,2026-11-25
+glyburide,True,Member of [through ingredient],"Diabetes Mellitus, Type 1",DISEASE,ci_with,2026-11-25
+glyburide,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+glyburide,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+glyburide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+glyburide,True,Member of [through ingredient],Sulfonylurea,EPC,has_epc,2026-11-25
+glyburide,True,Member of [through ingredient],Sulfonylurea-containing product,STRUCT,isa_structure,2026-11-25
+glyburide,True,Member of [through single-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+glyburide,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+glyburide,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+glyburide,True,Member of [through multi-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+glyburide,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+insulin,True,Member of [through ingredient],Insulin,CHEM,has_chemical_structure,2026-11-25
+insulin,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+insulin,True,Member of [through ingredient],Hypoglycemia,DISEASE,ci_with,2026-11-25
+insulin,True,Member of [through ingredient],"Diabetes Mellitus, Type 1",DISEASE,may_treat,2026-11-25
+insulin,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+insulin,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,may_treat,2026-11-25
+insulin,True,Member of [through ingredient],Hyperglycemia,DISEASE,may_treat,2026-11-25
+insulin,True,Member of [through ingredient],Hyperkalemia,DISEASE,may_treat,2026-11-25
+insulin,True,Member of [through ingredient],Myocardial Reperfusion Injury,DISEASE,may_treat,2026-11-25
+insulin,True,Member of [through ingredient],Human insulin-containing product,DISPOS,isa_disposition,2026-11-25
+insulin,True,Member of [through ingredient],Insulin,EPC,has_epc,2026-11-25
+insulin,True,Member of [through ingredient],Human insulin-containing product,STRUCT,isa_structure,2026-11-25
+insulin,True,Member of [through single-ingredient products],"Insulins and analogues for injection, fast-acting",ATC1-4,,2026-11-25
+insulin,True,Member of [through single-ingredient products],INSULIN,VA,has_VAClass_extended,2026-11-25
+insulin,True,Member of [through single-ingredient products],INSULIN,VA,has_VAClass,2026-11-25
+insulin,True,Member of [through multi-ingredient products],"Insulins and analogues for injection, intermediate- or long-acting combined with fast-acting",ATC1-4,,2026-11-25
+insulin,True,Member of [through multi-ingredient products],INSULIN,VA,has_VAClass_extended,2026-11-25
+insulin,True,Member of [through multi-ingredient products],INSULIN,VA,has_VAClass,2026-11-25
+metformin,True,Member of [through ingredient],Biguanides,CHEM,has_chemical_structure,2026-11-25
+metformin,True,Member of [through ingredient],Acidosis,DISEASE,ci_with,2026-11-25
+metformin,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+metformin,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+metformin,True,Member of [through ingredient],Liver Diseases,DISEASE,ci_with,2026-11-25
+metformin,True,Member of [through ingredient],Renal Insufficiency,DISEASE,ci_with,2026-11-25
+metformin,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+metformin,True,Member of [through ingredient],Biguanide,EPC,has_epc,2026-11-25
+metformin,True,Member of [through ingredient],Renal Excretion,PK,has_pk,2026-11-25
+metformin,True,Member of [through ingredient],Biguanide-containing product,STRUCT,isa_structure,2026-11-25
+metformin,True,Member of [through single-ingredient products],Biguanides,ATC1-4,,2026-11-25
+metformin,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+metformin,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+metformin,True,Member of [through multi-ingredient products],Combinations of oral blood glucose lowering drugs,ATC1-4,,2026-11-25
+metformin,True,Member of [through multi-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+metformin,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+metformin,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+miglitol,True,Member of [through ingredient],"Colitis, Ulcerative",DISEASE,ci_with,2026-11-25
+miglitol,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+miglitol,True,Member of [through ingredient],Digestive System Abnormalities,DISEASE,ci_with,2026-11-25
+miglitol,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+miglitol,True,Member of [through ingredient],Intestinal Pseudo-Obstruction,DISEASE,ci_with,2026-11-25
+miglitol,True,Member of [through ingredient],Malabsorption Syndromes,DISEASE,ci_with,2026-11-25
+miglitol,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+miglitol,True,Member of [through ingredient],Alpha-glucosidase inhibitor-containing product,DISPOS,isa_disposition,2026-11-25
+miglitol,True,Member of [through ingredient],alpha-Glucosidase Inhibitor,EPC,has_epc,2026-11-25
+miglitol,True,Member of [through ingredient],alpha Glucosidase Inhibitors,MOA,has_moa,2026-11-25
+miglitol,True,Member of [through ingredient],Nitrogen and/or nitrogen compound-containing product,STRUCT,isa_structure,2026-11-25
+miglitol,True,Member of [through single-ingredient products],Alpha glucosidase inhibitors,ATC1-4,,2026-11-25
+miglitol,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+nateglinide,True,Member of [through ingredient],"Diabetes Mellitus, Type 1",DISEASE,ci_with,2026-11-25
+nateglinide,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+nateglinide,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+nateglinide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+nateglinide,True,Member of [through ingredient],Glinide,EPC,has_epc,2026-11-25
+nateglinide,True,Member of [through ingredient],Potassium Channel Antagonists,MOA,has_moa,2026-11-25
+nateglinide,True,Member of [through single-ingredient products],"Other blood glucose lowering drugs, excl. insulins",ATC1-4,,2026-11-25
+nateglinide,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+nateglinide,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+pioglitazone,True,Member of [through ingredient],Thiazolidinediones,CHEM,has_chemical_structure,2026-11-25
+pioglitazone,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+pioglitazone,True,Member of [through ingredient],Heart Failure,DISEASE,ci_with,2026-11-25
+pioglitazone,True,Member of [through ingredient],Liver Diseases,DISEASE,ci_with,2026-11-25
+pioglitazone,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+pioglitazone,True,Member of [through ingredient],Thiazolidinedione-containing product,DISPOS,isa_disposition,2026-11-25
+pioglitazone,True,Member of [through ingredient],Peroxisome Proliferator-activated Receptor alpha Agonist,EPC,has_epc,2026-11-25
+pioglitazone,True,Member of [through ingredient],Peroxisome Proliferator-activated Receptor gamma Agonist,EPC,has_epc,2026-11-25
+pioglitazone,True,Member of [through ingredient],Thiazolidinedione,EPC,has_epc,2026-11-25
+pioglitazone,True,Member of [through ingredient],Peroxisome Proliferator-activated Receptor alpha Agonists,MOA,has_moa,2026-11-25
+pioglitazone,True,Member of [through ingredient],Peroxisome Proliferator-activated Receptor gamma Agonists,MOA,has_moa,2026-11-25
+pioglitazone,True,Member of [through ingredient],Thiazolidinedione-containing product,STRUCT,isa_structure,2026-11-25
+pioglitazone,True,Member of [through single-ingredient products],Thiazolidinediones,ATC1-4,,2026-11-25
+pioglitazone,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+pioglitazone,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+pioglitazone,True,Member of [through multi-ingredient products],Combinations of oral blood glucose lowering drugs,ATC1-4,,2026-11-25
+pioglitazone,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+pioglitazone,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+repaglinide,True,Member of [through ingredient],"Diabetes Mellitus, Type 1",DISEASE,ci_with,2026-11-25
+repaglinide,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+repaglinide,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+repaglinide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+repaglinide,True,Member of [through ingredient],Glinide,EPC,has_epc,2026-11-25
+repaglinide,True,Member of [through ingredient],Potassium Channel Antagonists,MOA,has_moa,2026-11-25
+repaglinide,True,Member of [through single-ingredient products],"Other blood glucose lowering drugs, excl. insulins",ATC1-4,,2026-11-25
+repaglinide,True,Member of [through single-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+repaglinide,True,Member of [through multi-ingredient products],Combinations of oral blood glucose lowering drugs,ATC1-4,,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Thiazolidinediones,CHEM,has_chemical_structure,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Heart Failure,DISEASE,ci_with,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Liver Diseases,DISEASE,ci_with,2026-11-25
+rosiglitazone,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Thiazolidinedione-containing product,DISPOS,isa_disposition,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Peroxisome Proliferator-activated Receptor gamma Agonist,EPC,has_epc,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Thiazolidinedione,EPC,has_epc,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Peroxisome Proliferator-activated Receptor gamma Agonists,MOA,has_moa,2026-11-25
+rosiglitazone,True,Member of [through ingredient],Thiazolidinedione-containing product,STRUCT,isa_structure,2026-11-25
+rosiglitazone,True,Member of [through single-ingredient products],Thiazolidinediones,ATC1-4,,2026-11-25
+rosiglitazone,True,Member of [through multi-ingredient products],Combinations of oral blood glucose lowering drugs,ATC1-4,,2026-11-25
+rosiglitazone,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass_extended,2026-11-25
+rosiglitazone,True,Member of [through multi-ingredient products],"ORAL HYPOGLYCEMIC AGENTS,ORAL",VA,has_VAClass,2026-11-25
+tolazamide,True,Member of [through ingredient],Sulfonylurea Compounds,CHEM,has_chemical_structure,2026-11-25
+tolazamide,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+tolazamide,True,Member of [through ingredient],Hypersensitivity,DISEASE,ci_with,2026-11-25
+tolazamide,True,Member of [through ingredient],Pregnancy,DISEASE,ci_with,2026-11-25
+tolazamide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+tolazamide,True,Member of [through ingredient],Sulfonylurea,EPC,has_epc,2026-11-25
+tolazamide,True,Member of [through ingredient],Sulfonylurea-containing product,STRUCT,isa_structure,2026-11-25
+tolazamide,True,Member of [through single-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+tolbutamide,True,Member of [through ingredient],Diabetic Ketoacidosis,DISEASE,ci_with,2026-11-25
+tolbutamide,True,Member of [through ingredient],Hypersensitivity,DISEASE,ci_with,2026-11-25
+tolbutamide,True,Member of [through ingredient],Pregnancy,DISEASE,ci_with,2026-11-25
+tolbutamide,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+tolbutamide,True,Member of [through ingredient],Sulfonylurea-containing product,STRUCT,isa_structure,2026-11-25
+tolbutamide,True,Member of [through single-ingredient products],Sulfonylureas,ATC1-4,,2026-11-25
+troglitazone,True,Member of [through ingredient],Drug Hypersensitivity,DISEASE,ci_with,2026-11-25
+troglitazone,True,Member of [through ingredient],"Diabetes Mellitus, Type 2",DISEASE,may_treat,2026-11-25
+troglitazone,True,Member of [through ingredient],Thiazolidinedione-containing product,DISPOS,isa_disposition,2026-11-25
+troglitazone,True,Member of [through ingredient],Thiazolidinedione-containing product,STRUCT,isa_structure,2026-11-25
+troglitazone,True,Member of [through single-ingredient products],Thiazolidinediones,ATC1-4,,2026-11-25
